@@ -1,0 +1,17 @@
+# How VS Code formats C++ when you save.
+BasedOnStyle: LLVM
+
+# Opening { stays on the same line.
+BreakBeforeBraces: Attach
+
+# 4 spaces, also inside namespaces, with public:/private: lined up with the class.
+IndentWidth: 4
+NamespaceIndentation: All
+AccessModifierOffset: -4
+
+# GLFWwindow* window, not GLFWwindow *window.
+PointerAlignment: Left
+
+# Don't wrap long lines or reorder includes.
+ColumnLimit: 0
+SortIncludes: Never

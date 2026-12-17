@@ -1,0 +1,15 @@
+{
+  // Let CMake tell the C++ extension where GLFW, Vulkan and the rest live.
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+
+  // Run CMake on its own when the project is opened.
+  "cmake.configureOnOpen": true,
+
+  // Always show the suggestion dropdown while typing code.
+  // VS Code's default hides it whenever there is grey inline text.
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "off",
+    "strings": "off"
+  }
+}

@@ -1,0 +1,8 @@
+# Everything CMake builds or downloads
+build/
+out/
+cmake-build-*/
+
+# Editor folders
+.idea/
+.vs/
