@@ -13,6 +13,5 @@ namespace Ygg {
 
     private:
         GLFWwindow* m_window;
-        VkSurfaceKHR m_surface;
     };
 } // namespace Ygg
