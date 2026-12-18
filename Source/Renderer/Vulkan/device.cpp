@@ -67,8 +67,15 @@ namespace Ygg {
         queueCreateInfo.queueFamilyIndex = m_graphicsQueueFamilyIndex;
         queueCreateInfo.pQueuePriorities = &priority;
 
+        VkPhysicalDeviceVulkan13Features deviceFeatures{};
+        deviceFeatures.sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_VULKAN_1_3_FEATURES;
+        deviceFeatures.pNext = nullptr;
+        deviceFeatures.dynamicRendering = VK_TRUE;
+        deviceFeatures.synchronization2 = VK_TRUE;
+
         VkDeviceCreateInfo deviceCreateInfo{};
         deviceCreateInfo.sType = VK_STRUCTURE_TYPE_DEVICE_CREATE_INFO;
+        deviceCreateInfo.pNext = &deviceFeatures;
         deviceCreateInfo.pQueueCreateInfos = &queueCreateInfo;
         deviceCreateInfo.queueCreateInfoCount = 1;
         deviceCreateInfo.enabledExtensionCount = 1;

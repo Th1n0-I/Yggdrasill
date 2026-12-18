@@ -5,6 +5,9 @@
 namespace Ygg {
     class Device {
     public:
+        Device(const Device&) = delete;
+        Device& operator=(const Device&) = delete;
+
         Device(VkInstance instance, VkSurfaceKHR surface);
         ~Device();
 

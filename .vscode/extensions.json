@@ -1,0 +1,8 @@
+{
+  // Extensions this project needs. VS Code offers to install them when the folder is opened.
+  "recommendations": [
+    "ms-vscode.cpptools",
+    "ms-vscode.cmake-tools",
+    "shader-slang.slang-language-extension"
+  ]
+}

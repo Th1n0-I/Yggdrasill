@@ -6,6 +6,9 @@
 namespace Ygg {
     class Surface {
     public:
+        Surface(const Surface&) = delete;
+        Surface& operator=(const Surface&) = delete;
+
         Surface(GLFWwindow* window, VkInstance instance);
         ~Surface();
 

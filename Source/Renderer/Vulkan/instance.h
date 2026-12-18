@@ -4,6 +4,9 @@
 namespace Ygg {
     class Instance {
     public:
+        Instance(const Instance&) = delete;
+        Instance& operator=(const Instance&) = delete;
+
         Instance();
         ~Instance();
 

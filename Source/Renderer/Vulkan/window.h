@@ -6,6 +6,9 @@
 namespace Ygg {
     class Window {
     public:
+        Window(const Window&) = delete;
+        Window& operator=(const Window&) = delete;
+
         Window(const std::string& title, int width, int height);
         ~Window();
 
